@@ -1,8 +1,7 @@
 # 🚀 PHPDocSpark by Mark Hazleton
 
-**Live Site**: [https://phpdoc.makeboldspark.com](https://phpdoc.makeboldspark.com)
+> **Archived December 14, 2026.** This PHP reference application is preserved as historical source. Its former Azure deployment is retired and the public hostname is offline. The deployment instructions and hosted links below describe the former service. Current Make Bold Solutions demonstrations are available at [DemoSite](https://demo.makeboldspark.com/).
 
-[![Live Site](https://img.shields.io/badge/🌐_Live_Site-phpdoc.makeboldspark.com-blue?style=for-the-badge)](https://phpdoc.makeboldspark.com)
 [![PHP](https://img.shields.io/badge/PHP-8.2+-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://php.net)
 [![Node.js](https://img.shields.io/badge/Node.js-18+-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
 [![Vite](https://img.shields.io/badge/Vite-7.1+-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev)
